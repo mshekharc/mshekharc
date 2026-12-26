@@ -1,6 +1,6 @@
 ### Hi, I'm Mrigank Shekhar 👋
 
-Network engineer and builder. I work across Cisco SD-WAN, cloud infrastructure (OCI) and homelab ops, and build AI tooling on the Claude API and the Model Context Protocol (MCP).
+Network engineer and builder. I work across Enterprise/ISP/Telco Network, Hyperscalers/Cloud Infrastructure (AWS/Azure/GCP/OCI) and homelab ops, and build AI tooling on the Claude API and the Model Context Protocol (MCP).
 
 **Featured work**
 
